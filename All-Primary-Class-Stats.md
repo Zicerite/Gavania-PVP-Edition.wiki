@@ -180,7 +180,7 @@
 * Mana Regen Every Second: 65
 
 
-**Falk:**
+**Falk (Playable Story Mode Character):**
 
 * HP: 700
 
