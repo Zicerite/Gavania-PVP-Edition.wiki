@@ -1,4 +1,4 @@
-**Primary Stats for each class:**
+# **Primary Stats for each class:**
 
 **Swordsman:**
 
@@ -11,16 +11,16 @@
 
 **Mage:**
 
-* HP: 800
+* HP: 650
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 80
 
 
 **Archer:**
 
-* HP: 800
+* HP: 500
 
 * Mana: 1000
 
@@ -29,7 +29,7 @@
 
 **Thief:**
 
-* HP: 800
+* HP: 550
 
 * Mana: 1000
 
@@ -38,7 +38,7 @@
 
 **Beast:**
 
-* HP: 800
+* HP: 750
 
 * Mana: 1000
 
@@ -47,56 +47,56 @@
 
 **Automation:**
 
-* HP: 800
+* HP: 900
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 30
 
 
 **Deity:**
 
-* HP: 800
+* HP: 750
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 45
 
 
 **Reaper:**
 
-* HP: 800
+* HP: 750
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 55
 
 
 **Gunman:**
 
-* HP: 800
+* HP: 700
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 30
 
 
 **Synergist:**
 
-* HP: 800
+* HP: 700
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 70
 
 
 **Bard:**
 
-* HP: 800
+* HP: 600
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 40
 
 
 **Dragon-Knight:**
@@ -105,30 +105,30 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 40
 
 
 **Insect:**
 
-* HP: 800
+* HP: 500
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 40
 
 
 **Archangel:**
 
-* HP: 800
+* HP: 1000
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 50
 
 
 **Archdemon:**
 
-* HP: 800
+* HP: 600
 
 * Mana: 1000
 
@@ -137,56 +137,56 @@
 
 **Phoenix:**
 
-* HP: 800
+* HP: 700
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 50
 
 
 **Shadow-Barbarian:**
 
-* HP: 800
+* HP: 700
 
-* Mana: 1000
+* Mana: N/A
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: N/A
 
 
 **Fairy:**
 
-* HP: 800
+* HP: 600
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 50
 
 
 **Sea-Turtle:**
 
-* HP: 800
+* HP: 900
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 60
 
 
 **Monk:**
 
-* HP: 800
+* HP: 650
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 65
 
 
 **Falk:**
 
-* HP: 800
+* HP: 700
 
-* Mana: 1000
+* Mana: N/A
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: N/A
 
 
 
