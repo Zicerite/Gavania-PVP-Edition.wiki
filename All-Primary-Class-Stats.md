@@ -132,7 +132,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 30
 
 
 **Phoenix:**
