@@ -18,7 +18,7 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
 
 -Seating: Seating is randomized. 8 Slots Max
 
-#####################################################################################
+############################################################
 
 -=Doubles Tournament Setup:=-
 
@@ -28,7 +28,7 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
 
 -Seating: Seating is randomized. 8 Slots Max
 
-#####################################################################################
+############################################################
 
 -=Singles and Doubles Tournament Rules:=-
 
@@ -107,20 +107,31 @@ There is a 8 second "shot clock" rule. If
 
 ############################################################
 
---Legal Stages:
+--Legal Stages (Singles):
 * -Majir Arena
 * -Totopa
 * -NeoNeon
 * -Blocklight
 
+--Legal Stages (Doubles):
+* -Majir Arena
+* -Totopa
+* -NeoNeon
+* -Blocklight
 
---Counterpick Stages:
+--Counterpick Stages (Singles):
 * -Sky Islands
 * -Gefiant Prison
 * -Aftermath
 * -Apotot
 
---Banned Stages:
+--Counterpick Stages (Doubles):
+* -Sky Islands
+* -Gefiant Prison
+* -Aftermath
+* -Apotot
+
+--Banned Stages (Singles):
 * -Battle For Earth
 * * -Reasons:
 * * * -Too big for 1v1's
@@ -129,6 +140,17 @@ There is a 8 second "shot clock" rule. If
 * -Bedroom
 * * -Reasons:
 * * * -Too big for 1v1's
+* * * -Too campy.
+
+--Banned Stages (Doubles):
+* -Battle For Earth
+* * -Reasons:
+* * * -Too big
+* * * -Too campy.
+* * * -Too much void.
+* -Bedroom
+* * -Reasons:
+* * * -Too big
 * * * -Too campy.
 
 ############################################################
