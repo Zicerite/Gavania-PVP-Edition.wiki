@@ -101,7 +101,7 @@
 
 **Dragon-Knight:**
 
-* HP: 800
+* HP: 850
 
 * Mana: 1000
 
