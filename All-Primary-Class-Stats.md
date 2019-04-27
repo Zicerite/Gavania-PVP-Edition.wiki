@@ -6,7 +6,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 30
 
 
 **Mage:**
@@ -15,7 +15,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 80
+* Mana Regen Every Second: 60
 
 
 **Archer:**
@@ -24,7 +24,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 30
 
 
 **Thief:**
@@ -42,7 +42,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Mana Regen Every Second: 30
 
 
 **Automation:**
@@ -60,7 +60,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 45
+* Mana Regen Every Second: 40
 
 
 **Reaper:**
@@ -69,7 +69,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 55
+* Mana Regen Every Second: 40
 
 
 **Gunman:**
@@ -87,7 +87,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 70
+* Mana Regen Every Second: 50
 
 
 **Bard:**
@@ -96,7 +96,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 40
+* Mana Regen Every Second: 30
 
 
 **Dragon-Knight:**
@@ -105,7 +105,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 40
+* Mana Regen Every Second: 35
 
 
 **Insect:**
@@ -114,7 +114,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 40
+* Mana Regen Every Second: 35
 
 
 **Archangel:**
@@ -123,7 +123,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 50
+* Mana Regen Every Second: 40
 
 
 **Archdemon:**
@@ -141,7 +141,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 50
+* Mana Regen Every Second: 40
 
 
 **Shadow-Barbarian:**
@@ -159,7 +159,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 50
+* Mana Regen Every Second: 45
 
 
 **Sea-Turtle:**
@@ -168,7 +168,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 60
+* Mana Regen Every Second: 45
 
 
 **Monk:**
@@ -177,7 +177,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 65
+* Mana Regen Every Second: 55
 
 
 **Falk (Playable Story Mode Character):**
