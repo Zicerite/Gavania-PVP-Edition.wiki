@@ -109,12 +109,14 @@ There is a 8 second "shot clock" rule. If
 
 --Legal Stages (Singles):
 * -Majir Arena
+* -Majir Arena (Void)
 * -Totopa
 * -NeoNeon
 * -Blocklight
 
 --Legal Stages (Doubles):
 * -Majir Arena
+* -Majir Arena (Void)
 * -Totopa
 * -NeoNeon
 * -Blocklight
