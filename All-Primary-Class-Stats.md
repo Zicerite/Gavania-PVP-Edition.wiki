@@ -146,7 +146,7 @@
 
 **Shadow-Barbarian:**
 
-* HP: 700
+* HP: 850
 
 * Mana: N/A
 
