@@ -8,6 +8,8 @@
 
 * Mana Regen Every Second: 30
 
+* Base Speed: 8%
+
 
 **Mage:**
 
@@ -16,6 +18,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 60
+
+* Base Speed: 5%
 
 
 **Archer:**
@@ -26,6 +30,8 @@
 
 * Mana Regen Every Second: 30
 
+* Base Speed: 15%
+
 
 **Thief:**
 
@@ -34,6 +40,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 35
+
+* Base Speed: 14%
 
 
 **Beast:**
@@ -44,6 +52,8 @@
 
 * Mana Regen Every Second: 30
 
+* Base Speed: 13%
+
 
 **Automation:**
 
@@ -52,6 +62,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 30
+
+* Base Speed: 0%
 
 
 **Deity:**
@@ -62,6 +74,8 @@
 
 * Mana Regen Every Second: 40
 
+* Base Speed: 12%
+
 
 **Reaper:**
 
@@ -70,6 +84,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 40
+
+* Base Speed: 13%
 
 
 **Gunman:**
@@ -80,6 +96,8 @@
 
 * Mana Regen Every Second: 30
 
+* Base Speed: 9%
+
 
 **Synergist:**
 
@@ -88,6 +106,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 50
+
+* Base Speed: 8%
 
 
 **Bard:**
@@ -98,6 +118,8 @@
 
 * Mana Regen Every Second: 30
 
+* Base Speed: 7%
+
 
 **Dragon-Knight:**
 
@@ -106,6 +128,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 35
+
+* Base Speed: 10%
 
 
 **Insect:**
@@ -116,6 +140,8 @@
 
 * Mana Regen Every Second: 35
 
+* Base Speed: 20%
+
 
 **Archangel:**
 
@@ -124,6 +150,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 40
+
+* Base Speed: 0%
 
 
 **Archdemon:**
@@ -134,6 +162,8 @@
 
 * Mana Regen Every Second: 30
 
+* Base Speed: 8%
+
 
 **Phoenix:**
 
@@ -142,6 +172,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 40
+
+* Base Speed: 8%
 
 
 **Shadow-Barbarian:**
@@ -152,6 +184,8 @@
 
 * Mana Regen Every Second: N/A
 
+* Base Speed: 4%
+
 
 **Fairy:**
 
@@ -160,6 +194,8 @@
 * Mana: 1000
 
 * Mana Regen Every Second: 45
+
+* Base Speed: 10%
 
 
 **Sea-Turtle:**
@@ -170,6 +206,8 @@
 
 * Mana Regen Every Second: 45
 
+* Base Speed: 0%
+
 
 **Monk:**
 
@@ -179,6 +217,8 @@
 
 * Mana Regen Every Second: 55
 
+* Base Speed: 7%
+
 
 **Falk (Playable Story Mode Character):**
 
@@ -187,6 +227,8 @@
 * Mana: N/A
 
 * Mana Regen Every Second: N/A
+
+* Base Speed: 17%
 
 
 
