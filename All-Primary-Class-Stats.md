@@ -30,7 +30,7 @@
 
 * Mana Regen Every Second: 30
 
-* Base Speed: 15%
+* Base Speed: 16%
 
 
 **Thief:**
@@ -118,7 +118,7 @@
 
 * Mana Regen Every Second: 30
 
-* Base Speed: 7%
+* Base Speed: 5%
 
 
 **Dragon-Knight:**
@@ -140,7 +140,7 @@
 
 * Mana Regen Every Second: 35
 
-* Base Speed: 20%
+* Base Speed: 25%
 
 
 **Archangel:**
@@ -228,7 +228,7 @@
 
 * Mana Regen Every Second: N/A
 
-* Base Speed: 17%
+* Base Speed: 18%
 
 
 
