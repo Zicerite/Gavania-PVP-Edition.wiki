@@ -6,7 +6,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 30
+* Natural Mana Regeneration Every Second: 30
 
 * Base Speed: 8%
 
@@ -17,7 +17,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 60
+* Natural Mana Regeneration Every Second: 60
 
 * Base Speed: 5%
 
@@ -28,7 +28,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 30
+* Natural Mana Regeneration Every Second: 30
 
 * Base Speed: 16%
 
@@ -39,7 +39,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Natural Mana Regeneration Every Second: 35
 
 * Base Speed: 14%
 
@@ -50,7 +50,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 30
+* Natural Mana Regeneration Every Second: 30
 
 * Base Speed: 13%
 
@@ -61,7 +61,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 30
+* Natural Mana Regeneration Every Second: 30
 
 * Base Speed: 0%
 
@@ -72,7 +72,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 40
+* Natural Mana Regeneration Every Second: 40
 
 * Base Speed: 12%
 
@@ -83,7 +83,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 40
+* Natural Mana Regeneration Every Second: 40
 
 * Base Speed: 13%
 
@@ -94,7 +94,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 30
+* Natural Mana Regeneration Every Second: 30
 
 * Base Speed: 9%
 
@@ -105,7 +105,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 50
+* Natural Mana Regeneration Every Second: 50
 
 * Base Speed: 8%
 
@@ -116,7 +116,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 30
+* Natural Mana Regeneration Every Second: 30
 
 * Base Speed: 5%
 
@@ -127,7 +127,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Natural Mana Regeneration Every Second: 35
 
 * Base Speed: 10%
 
@@ -138,7 +138,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 35
+* Natural Mana Regeneration Every Second: 35
 
 * Base Speed: 25%
 
@@ -149,7 +149,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 40
+* Natural Mana Regeneration Every Second: 40
 
 * Base Speed: 0%
 
@@ -160,7 +160,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 30
+* Natural Mana Regeneration Every Second: 30
 
 * Base Speed: 8%
 
@@ -171,7 +171,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 40
+* Natural Mana Regeneration Every Second: 40
 
 * Base Speed: 8%
 
@@ -182,7 +182,7 @@
 
 * Mana: N/A
 
-* Mana Regen Every Second: N/A
+* Natural Mana Regeneration Every Second: N/A
 
 * Base Speed: 4%
 
@@ -193,7 +193,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 45
+* Natural Mana Regeneration Every Second: 45
 
 * Base Speed: 10%
 
@@ -204,7 +204,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 45
+* Natural Mana Regeneration Every Second: 45
 
 * Base Speed: 0%
 
@@ -215,7 +215,7 @@
 
 * Mana: 1000
 
-* Mana Regen Every Second: 55
+* Natural Mana Regeneration Every Second: 55
 
 * Base Speed: 7%
 
@@ -226,9 +226,7 @@
 
 * Mana: N/A
 
-* Mana Regen Every Second: N/A
+* Natural Mana Regeneration Every Second: N/A
 
 * Base Speed: 18%
-
-
 
