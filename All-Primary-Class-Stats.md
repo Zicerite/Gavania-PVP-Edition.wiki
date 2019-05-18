@@ -52,7 +52,7 @@
 
 * Natural Mana Regeneration Every Second: 30
 
-* Base Speed: 13%
+* Base Speed: 18%
 
 
 **Automation:**
