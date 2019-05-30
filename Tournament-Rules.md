@@ -113,6 +113,7 @@ There is a 8 second "shot clock" rule. If
 * -Totopa
 * -NeoNeon
 * -Blocklight
+* -Colosseum
 
 --Legal Stages (Doubles):
 * -Majir Arena
@@ -120,6 +121,7 @@ There is a 8 second "shot clock" rule. If
 * -Totopa
 * -NeoNeon
 * -Blocklight
+* -Colosseum
 
 --Counterpick Stages (Singles):
 * -Sky Islands
