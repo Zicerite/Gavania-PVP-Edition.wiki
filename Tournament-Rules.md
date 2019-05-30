@@ -4,7 +4,7 @@
 
 Originally Written: July 16th, 2018
 
-Rules Revisions: 9
+Rules Revisions: 10
 
 Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generator 
 
