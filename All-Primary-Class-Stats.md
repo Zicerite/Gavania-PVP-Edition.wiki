@@ -215,7 +215,7 @@
 
 * Mana: 1000
 
-* Natural Mana Regeneration Every Second: 55
+* Natural Mana Regeneration Every Second: 50
 
 * Base Speed: 7%
 
