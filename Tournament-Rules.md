@@ -110,7 +110,6 @@ There is a 8 second "shot clock" rule. If
 --Legal Stages (Singles):
 * -Majir Arena
 * -Majir Arena (Void)
-* -Totopa
 * -NeoNeon
 * -Blocklight
 * -Colosseum
@@ -125,6 +124,7 @@ There is a 8 second "shot clock" rule. If
 * -Colosseum
 
 --Counterpick Stages (Singles):
+* -Totopa
 * -Sky Islands
 * -Gefiant Prison
 * -Aftermath (Mini)
