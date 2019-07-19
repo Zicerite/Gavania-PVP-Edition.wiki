@@ -135,6 +135,7 @@ There is a 8 second "shot clock" rule. If
 * -Gefiant Prison
 * -Aftermath
 * -Apotot
+* -Colosseum (Whole)
 
 --Banned Stages (Singles):
 * -Battle For Earth
@@ -150,6 +151,9 @@ There is a 8 second "shot clock" rule. If
 * * -Reasons:
 * * * -Too big for 1v1's
 * * * -Too campy.
+* -Colosseum (Whole)
+* * -Reasons:
+* * * -Too big for 1v1's
 
 --Banned Stages (Doubles):
 * -Battle For Earth
