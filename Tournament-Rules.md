@@ -120,13 +120,14 @@ There is a 8 second "shot clock" rule. If
 * -Majir Arena (Void)
 * -Totopa
 * -NeoNeon
+* -Aftermath (Mini)
 * -Blocklight
 * -Colosseum
 
 --Counterpick Stages (Singles):
 * -Sky Islands
 * -Gefiant Prison
-* -Aftermath
+* -Aftermath (Mini)
 * -Apotot
 
 --Counterpick Stages (Doubles):
@@ -142,6 +143,10 @@ There is a 8 second "shot clock" rule. If
 * * * -Too campy.
 * * * -Too much void.
 * -Bedroom
+* * -Reasons:
+* * * -Too big for 1v1's
+* * * -Too campy.
+* -Aftermath
 * * -Reasons:
 * * * -Too big for 1v1's
 * * * -Too campy.
