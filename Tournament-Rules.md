@@ -112,6 +112,7 @@ There is a 8 second "shot clock" rule. If
 * -Majir Arena (Void)
 * -NeoNeon
 * -Blocklight
+* -Hellas
 * -Colosseum
 
 --Legal Stages (Doubles):
@@ -121,6 +122,7 @@ There is a 8 second "shot clock" rule. If
 * -NeoNeon
 * -Aftermath (Mini)
 * -Blocklight
+* -Hellas
 * -Colosseum
 
 --Counterpick Stages (Singles):
