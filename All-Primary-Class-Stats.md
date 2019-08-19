@@ -46,13 +46,13 @@
 
 **Beast:**
 
-* HP: 750
+* HP: 700
 
 * Mana: 1000
 
 * Natural Mana Regeneration Every Second: 30
 
-* Base Speed: 18%
+* Base Speed: 20%
 
 
 **Automation:**
