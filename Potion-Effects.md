@@ -58,7 +58,7 @@ Formula: Stamina Healed = (Internal_Tier+1) **Every 0.4 seconds.**
 
 # Poison:
 Damage Formula:
-* Percent of Missing HP Damage = ((Internal_Tier + 4) + (Internal_Tier * Internal_Tier)) **Every 1.25 seconds**
+* Percent of Missing HP Damage = ((Internal_Tier + 5) + (Internal_Tier * Internal_Tier)) **Every 1.25 seconds**
 * Flat Damage = ((Internal_Tier + 5) * 1.5)
 
 Mana Damage Formula:
@@ -73,8 +73,8 @@ Note 3: Reaper's "Decay Shield" passive does not reduce mana damage.
 
 Note 4: Poison prevents Natural HP and Mana Regeneration.
 
-* Poison 1: 4% Missing Damage, 7.5 Flat Damage, -20 Mana Damage
-* Poison 2: 6% Missing Damage, 9 Flat Damage, -30 Mana Damage
-* Poison 3: 10% Missing Damage, 10.5 Flat Damage, -40 Mana Damage
-* Poison 4: 16% Missing Damage, 12 Flat Damage, -50 Mana Damage
-* Poison 5+: 24% Missing Damage, 13.5 Flat Damage, -60 Mana Damage
+* Poison 1: 5% Missing Damage, 7.5 Flat Damage, -20 Mana Damage
+* Poison 2: 7% Missing Damage, 9 Flat Damage, -30 Mana Damage
+* Poison 3: 11% Missing Damage, 10.5 Flat Damage, -40 Mana Damage
+* Poison 4: 17% Missing Damage, 12 Flat Damage, -50 Mana Damage
+* Poison 5+: 25% Missing Damage, 13.5 Flat Damage, -60 Mana Damage
