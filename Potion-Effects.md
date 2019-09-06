@@ -53,4 +53,25 @@ Formula: Stamina Healed = (Internal_Tier+1) **Every 0.4 seconds.**
 
 * Speed 1: 1 Stamina every 0.4 Seconds
 * Speed 2: 2 Stamina every 0.4 Seconds
-* Speed 3: 3 Stamina every 0.4 Seconds
+* Speed 3+: 3 Stamina every 0.4 Seconds
+
+
+# Poison:
+Damage Formula: 6% of Missing Health, + 4 Flat Damage. ** Every Poison Tick **
+
+Mana Damage Formula: -40 ** Every Poison Tick **
+
+
+Note 1: Missing Health refers to the difference between their current, and max HP, meaning Poison deals more damage the less HP the afflicted has.
+
+
+Note 2: Poison deals damage every time a Poison tick occurs. The delay between each Tick is dependent on the Poison Tier.
+
+
+Note 3: Poison only deals 1 Damage when below 10% HP, and does not deal Mana Damage when below 10% HP.
+
+
+Note 4: Poison's Mana Damage is always -40, even if you are playing the Reaper class.
+
+
+* Poison 1+ Tick: Every 1.25 Seconds
