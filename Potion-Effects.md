@@ -48,14 +48,6 @@ Formula: Cooldown = (0.4*(Internal_Tier+0.4)) Seconds, **Every 1 second.**
 * Haste 10+: 4.0 second reduction
 
 
-# Speed:
-Formula: Stamina Healed = (Internal_Tier+1) **Every 0.4 seconds.**
-
-* Speed 1: 1 Stamina every 0.4 Seconds
-* Speed 2: 2 Stamina every 0.4 Seconds
-* Speed 3+: 3 Stamina every 0.4 Seconds
-
-
 # Poison:
 Damage Formula:
 * Percent of Missing HP Damage = ((Internal_Tier + 5) + (Internal_Tier * Internal_Tier)) **Every 1.25 seconds**
@@ -84,3 +76,29 @@ Note 4: Poison prevents Natural HP and Mana Regeneration.
 Damage Formula = TBA **Every 1.5 seconds.**
 
 * Wither 1+: 0.5% Percent HP, 10 Flat Damage, 12 Stamina
+
+
+# Speed:
+Formula: Stamina Healed = (Internal_Tier+1) **Every 0.4 seconds.**
+
+* Speed 1: 1 Stamina every 0.4 Seconds
+* Speed 2: 2 Stamina every 0.4 Seconds
+* Speed 3+: 3 Stamina every 0.4 Seconds
+
+
+# Slowness:
+* Disables Natural Stamina Regeneration.
+
+
+# Fatigue:
+* Disables Left and Right click skills.
+
+
+# Invisibility:
+Random chance of Dodging the damage of an attack.
+Formula: ((Internal_Tier + 1) * 0.1)% Chance
+
+* Invisibility 1: 10% Chance
+* Invisibility 2: 20% Chance
+* Invisibility 3: 30% Chance
+* etc
