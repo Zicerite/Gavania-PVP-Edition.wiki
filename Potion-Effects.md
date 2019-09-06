@@ -58,11 +58,11 @@ Formula: Stamina Healed = (Internal_Tier+1) **Every 0.4 seconds.**
 
 # Poison:
 Damage Formula:
-* Percent of Missing HP Damage = ((Internal_Tier + 4) + (Internal_Tier * Internal_Tier)) ** Every 1.25 seconds **
+* Percent of Missing HP Damage = ((Internal_Tier + 4) + (Internal_Tier * Internal_Tier)) **Every 1.25 seconds**
 * Flat Damage = ((Internal_Tier + 3) * 1.33)
 
 Mana Damage Formula:
-* Mana Damage = (-1 * ((Internal_Tier * 10) + 20)) ** Every 1.25 seconds **
+* Mana Damage = (-1 * ((Internal_Tier * 10) + 20)) **Every 1.25 seconds**
 
 
 Note 1: Missing Health refers to the difference between their current, and max HP, meaning Poison deals more damage the less HP the afflicted has.
