@@ -67,8 +67,14 @@ Mana Damage Formula:
 
 Note 1: Missing Health refers to the difference between their current, and max HP, meaning Poison deals more damage the less HP the afflicted has.
 
-Note 2: Poison doesn't do anything when below 10% HP
+Note 2: Poison doesn't do anything when below 10% HP.
 
 Note 3: Reaper's "Decay Shield" passive does not reduce mana damage.
 
-* Poison 1+ Tick: Every 1.25 Seconds
+Note 4: Poison prevents Natural Mana Regeneration.
+
+* Poison 1: 4% Missing Damage, 3.99 Flat Damage, -20 Mana Damage
+* Poison 2: 6% Missing Damage, 5.32 Flat Damage, -30 Mana Damage
+* Poison 3: 10% Missing Damage, 6.65 Flat Damage, -40 Mana Damage
+* Poison 4: 4% Missing Damage, 3.99 Flat Damage, -50 Mana Damage
+* Poison 5+: 4% Missing Damage, 3.99 Flat Damage, -60 Mana Damage
