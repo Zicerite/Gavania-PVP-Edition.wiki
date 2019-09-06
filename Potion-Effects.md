@@ -76,5 +76,5 @@ Note 4: Poison prevents Natural Mana Regeneration.
 * Poison 1: 4% Missing Damage, 3.99 Flat Damage, -20 Mana Damage
 * Poison 2: 6% Missing Damage, 5.32 Flat Damage, -30 Mana Damage
 * Poison 3: 10% Missing Damage, 6.65 Flat Damage, -40 Mana Damage
-* Poison 4: 4% Missing Damage, 3.99 Flat Damage, -50 Mana Damage
-* Poison 5+: 4% Missing Damage, 3.99 Flat Damage, -60 Mana Damage
+* Poison 4: 16% Missing Damage, 7.98 Flat Damage, -50 Mana Damage
+* Poison 5+: 24% Missing Damage, 9.31 Flat Damage, -60 Mana Damage
