@@ -46,3 +46,11 @@ Formula: Cooldown = (0.4*(Internal_Tier+0.4)) Seconds, **Every 1 second.**
 * Haste 8: 3.2 second reduction
 * Haste 9: 3.6 second reduction
 * Haste 10+: 4.0 second reduction
+
+
+# Speed:
+Formula: Stamina Healed = (Internal_Tier+1) **Every 0.4 seconds.**
+
+* Speed 1: 1 Stamina every 0.4 Seconds
+* Speed 2: 2 Stamina every 0.4 Seconds
+* Speed 3: 3 Stamina every 0.4 Seconds
