@@ -71,7 +71,7 @@ Note 2: Poison doesn't do anything when below 10% HP.
 
 Note 3: Reaper's "Decay Shield" passive does not reduce mana damage.
 
-Note 4: Poison prevents Natural Mana Regeneration.
+Note 4: Poison prevents Natural HP and Mana Regeneration.
 
 * Poison 1: 4% Missing Damage, 3.99 Flat Damage, -20 Mana Damage
 * Poison 2: 6% Missing Damage, 5.32 Flat Damage, -30 Mana Damage
