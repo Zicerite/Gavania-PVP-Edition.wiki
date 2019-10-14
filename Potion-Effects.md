@@ -75,7 +75,7 @@ Note 4: Poison prevents Natural HP and Mana Regeneration.
 # Wither: (Will change next patch)
 Damage Formula = TBA **Every 1.5 seconds.**
 
-* Wither 1+: 0.5% Percent HP, 10 Flat Damage, 12 Stamina
+* Wither 1+: 1% Percent HP, 10 Flat Damage, 15 Stamina
 
 
 # Speed:
