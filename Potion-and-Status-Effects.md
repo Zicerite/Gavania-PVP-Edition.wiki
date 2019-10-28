@@ -122,9 +122,18 @@ Formula: Stamina Healed = (Internal_Tier+1) **Every 0.333 seconds.**
 
 # Invisibility:
 Random chance of Dodging the damage of an attack.
+
 Formula: ((Internal_Tier + 1) * 0.1)% Chance
 
 * Invisibility 1: 10% Chance
 * Invisibility 2: 20% Chance
 * Invisibility 3: 30% Chance
 * etc
+
+
+# Ignition:
+Damage: 3% Max HP, + 5 Flat Damage **Every 1 second.**
+
+Note 1: Having Fire Resistance makes you immune to the damage, and cleanses it immediately.
+
+Note 2: Phoenix takes 50% less damage from Ignition.
