@@ -136,4 +136,6 @@ Damage: 3% Max HP, + 5 Flat Damage **Every 1 second.**
 
 Note 1: Having Fire Resistance makes you immune to the damage, and cleanses it immediately.
 
-Note 2: Phoenix takes 50% less damage from Ignition.
+Note 2: Phoenix takes 50% less damage from this effect.
+
+Note 2: Falk is immune to this effect.
