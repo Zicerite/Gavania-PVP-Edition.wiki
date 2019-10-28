@@ -171,7 +171,7 @@ Damage: 8% Max HP, + 5 Flat Damage
 Note 1: This is currently unused, as there is no Witches being used on the server at all.
 
 
-# Contact (Cactus):
-Damage: 2% Max HP, + 2 Flat Damage **Every 0.5 seconds.**
+# Death:
+Instant Cooldown Reduction: 10% Current, then +8 more seconds reduced.
 
-Note 1: This is currently unused, as there is no Cactus blocks in any of the maps.
+Note 1: This effects all skills.
