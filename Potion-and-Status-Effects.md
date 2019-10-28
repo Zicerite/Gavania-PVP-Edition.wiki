@@ -131,11 +131,47 @@ Formula: ((Internal_Tier + 1) * 0.1)% Chance
 * etc
 
 
+# Fire Resistance:
+Makes you immune to all Fire Damage, and Fire type environmental effects.
+
+Note 1: Falk passively has Fire Resistance, thus making him immune to all fire type effects at all times.
+
+
 # Ignition:
 Damage: 3% Max HP, + 5 Flat Damage **Every 1 second.**
 
-Note 1: Having Fire Resistance makes you immune to the damage, and cleanses it immediately.
+Note 1: Having Fire Resistance makes you immune to this effect.
 
 Note 2: Phoenix takes 50% less damage from this effect.
 
-Note 2: Falk is immune to this effect.
+
+# Hot Floor (Magma Block):
+Damage: 6% Max HP, + 6 Flat Damage **Every 0.5 seconds.**
+
+Note 1: Having Fire Resistance makes you immune to this effect.
+
+
+# Lava:
+Damage: 8% Max HP, + 6 Flat Damage **Every 0.5 seconds.**
+
+Note 1: Having Fire Resistance makes you immune to this effect.
+
+Note 2: Lava causes a lingering Ignition effect, the longer you are in the lava. (This is a Minecraft thing that can't be changed.)
+
+
+# Contact (Cactus):
+Damage: 2% Max HP, + 2 Flat Damage **Every 0.5 seconds.**
+
+Note 1: This is currently unused, as there is no Cactus blocks in any of the maps.
+
+
+# Magic (Instant Damage Potions):
+Damage: 8% Max HP, + 5 Flat Damage
+
+Note 1: This is currently unused, as there is no Witches being used on the server at all.
+
+
+# Contact (Cactus):
+Damage: 2% Max HP, + 2 Flat Damage **Every 0.5 seconds.**
+
+Note 1: This is currently unused, as there is no Cactus blocks in any of the maps.
