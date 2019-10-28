@@ -58,18 +58,18 @@ Formula: Mana Drained = (4+(Internal_Tier*3))-1 **Every 0.25 seconds.**
 
 
 # Haste:
-Formula: Cooldown = (0.4*(Internal_Tier+0.4)) Seconds, **Every 1 second.**
+Formula: Cooldown = (0.1+(Internal_Tier*0.05)) Seconds, **Every 0.25 seconds.**
 
-* Haste 1: 0.4 second reduction
-* Haste 2: 0.8 second reduction
-* Haste 3: 1.2 second reduction
-* Haste 4: 1.6 second reduction
-* Haste 5: 2.0 second reduction
-* Haste 6: 2.4 second reduction
-* Haste 7: 2.8 second reduction
-* Haste 8: 3.2 second reduction
-* Haste 9: 3.6 second reduction
-* Haste 10+: 4.0 second reduction
+* Haste 1: 0.1 second reduction (0.4/s)
+* Haste 2: 0.15 second reduction (0.6/s)
+* Haste 3: 0.2 second reduction (0.8/s)
+* Haste 4: 0.25 second reduction (1/s)
+* Haste 5: 0.3 second reduction (1.2/s)
+* Haste 6: 0.35 second reduction (1.4/s)
+* Haste 7: 0.4 second reduction (1.6/s)
+* Haste 8: 0.45 second reduction (1.8/s)
+* Haste 9: 0.5 second reduction (2/s)
+* Haste 10+: 0.55 second reduction (2.2/s)
 
 
 # Poison:
