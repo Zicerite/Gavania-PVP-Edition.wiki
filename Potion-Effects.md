@@ -103,11 +103,13 @@ Damage Formula = TBA **Every 1.5 seconds.**
 
 
 # Speed:
-Formula: Stamina Healed = (Internal_Tier+1) **Every 0.4 seconds.**
+Formula: Stamina Healed = (Internal_Tier+1) **Every 0.333 seconds.**
 
-* Speed 1: 1 Stamina every 0.4 Seconds
-* Speed 2: 2 Stamina every 0.4 Seconds
-* Speed 3+: 3 Stamina every 0.4 Seconds
+* Speed 1: 1 Stamina (3.333/s)
+* Speed 2: 2 Stamina (6.666/s)
+* Speed 3: 3 Stamina (9.999/s)
+* Speed 4: 4 Stamina (13.332/s)
+* Speed 5+: 5 Stamina (16.335/s)
 
 
 # Slowness:
