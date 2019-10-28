@@ -211,6 +211,31 @@ Prevents vertical and horizontal movement on the afflicted.
 Tries to prevent the movement of afflicted enemies, and prevents the casting of all skills.
 
 
+# Invincible:
+Prevents regular damage being taken on the afflicted.
+
+Note 1: Piercing damage goes through this.
+
+
+# Hitstun Immunity Armor (HIA):
+Prevents Hitstun from being inflicted on the afflicted.
+
+
+# Demonic Bleeding:
+Causes a 60% Healing debuff.
+Deals 10 Stamina Damage per second.
+Causes a 15% Damage and Defense debuff.
+
+For Shadow-Barbarians exclusively:
+Damaging a target with the Demonic
+Bleed status effect, drains 50 Mana,
+8 Stamina, and heals 75% of the
+dealt damage. Shadow-Barbarians
+can not be inflicted with this status
+effect. This status effect can not be
+cleansed. Only players are affected by this.
+
+
 # Death:
 Instant Cooldown Reduction: 10% Current, then +8 more seconds reduced.
 
