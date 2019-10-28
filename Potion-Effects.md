@@ -19,18 +19,33 @@ Examples: HP Regen 2 heals 0.5% Max HP, plus a flat of 4 HP.
 
 
 # Mana Regen:
-Formula: Mana Healed = (0.1%Max*(Internal_Tier+1) + (1.5+(Internal_Tier*1.5))) **Every 0.4 seconds.**
+Formula: Mana Healed = (4+(Internal_Tier*3)) **Every 0.25 seconds.**
 
-* Mana Regen 1: 0.1% + 1.5
-* Mana Regen 2: 0.2% + 3.0
-* Mana Regen 3: 0.3% + 4.5
-* Mana Regen 4: 0.4% + 6.0
-* Mana Regen 5: 0.5% + 7.5
-* Mana Regen 6: 0.6% + 9.0
-* Mana Regen 7: 0.7% + 10.5
-* Mana Regen 8: 0.8% + 12.0
-* Mana Regen 9: 0.9% + 13.5
-* Mana Regen 10+: 1.0% + 15.0
+* Mana Regen 1: 4 (16/s)
+* Mana Regen 2: 7 (28/s)
+* Mana Regen 3: 10 (40/s)
+* Mana Regen 4: 13 (52/s)
+* Mana Regen 5: 16 (64/s)
+* Mana Regen 6: 19 (76/s)
+* Mana Regen 7: 22 (88/s)
+* Mana Regen 8: 25 (100/s)
+* Mana Regen 9: 28 (112/s)
+* Mana Regen 10+: 31 (124/s)
+
+
+# Mana Degen:
+Formula: Mana Drained = (4+(Internal_Tier*3))-1 **Every 0.25 seconds.**
+
+* Mana Regen 1: -4 (-16/s)
+* Mana Regen 2: -7 (-28/s)
+* Mana Regen 3: -10 (-40/s)
+* Mana Regen 4: -13 (-52/s)
+* Mana Regen 5: -16 (-64/s)
+* Mana Regen 6: -19 (-76/s)
+* Mana Regen 7: -22 (-88/s)
+* Mana Regen 8: -25 (-100/s)
+* Mana Regen 9: -28 (-112/s)
+* Mana Regen 10+: -31 (-124/s)
 
 
 # Haste:
