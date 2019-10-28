@@ -181,6 +181,36 @@ Damage: 8% Max HP, + 5 Flat Damage
 Note 1: This is currently unused, as there is no Witches being used on the server at all.
 
 
+# Disarm:
+Blocks Physical Attacks from triggering.
+
+Note 1: Technically unused by itself, but is active with Silence to create the Hitstun effect.
+
+
+# Silence:
+Blocks Skill Attacks from triggering.
+
+Note 1: Technically unused by itself, but is active with Disarm to create the Hitstun effect.
+
+
+# Hitstun:
+Blocks All Attacks from triggering. This is a combination of Disarm and Silence.
+
+Note 1: Due to a chat problem, the chat will say that you are "Silenced" rather than in Hitstun.
+
+
+# Cursed:
+Prevents, and instantly purges, all positive effects on the afflicted.
+
+
+# Rooted:
+Prevents vertical and horizontal movement on the afflicted.
+
+
+# Stun:
+Tries to prevent the movement of afflicted enemies, and prevents the casting of all skills.
+
+
 # Death:
 Instant Cooldown Reduction: 10% Current, then +8 more seconds reduced.
 
