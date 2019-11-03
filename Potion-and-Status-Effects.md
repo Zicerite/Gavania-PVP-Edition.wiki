@@ -6,24 +6,44 @@
 Formula: HP Healed = (0.6%Max + (1+(Internal_Tier*2))) **Every 0.25 seconds.**
 
 * HP Regen 1: 0.6% + 1
+* * Assuming 500 HP: 16/s
+* * Assuming 750 HP: 22/s
 * * Assuming 1000 HP: 28/s
 * HP Regen 2: 0.6% + 3
+* * Assuming 500 HP: 24/s
+* * Assuming 750 HP: 30/s
 * * Assuming 1000 HP: 36/s
 * HP Regen 3: 0.6% + 5
+* * Assuming 500 HP: 32/s
+* * Assuming 750 HP: 38/s
 * * Assuming 1000 HP: 44/s
 * HP Regen 4: 0.6% + 7
+* * Assuming 500 HP: 40/s
+* * Assuming 750 HP: 46/s
 * * Assuming 1000 HP: 52/s
 * HP Regen 5: 0.6% + 9
+* * Assuming 500 HP: 48/s
+* * Assuming 750 HP: 54/s
 * * Assuming 1000 HP: 60/s
 * HP Regen 6: 0.6% + 11
+* * Assuming 500 HP: 56/s
+* * Assuming 750 HP: 62/s
 * * Assuming 1000 HP: 68/s
 * HP Regen 7: 0.6% + 13
+* * Assuming 500 HP: 64/s
+* * Assuming 750 HP: 70/s
 * * Assuming 1000 HP: 76/s
 * HP Regen 8: 0.6% + 15
+* * Assuming 500 HP: 72/s
+* * Assuming 750 HP: 78/s
 * * Assuming 1000 HP: 84/s
 * HP Regen 9: 0.6% + 17
+* * Assuming 500 HP: 80/s
+* * Assuming 750 HP: 86/s
 * * Assuming 1000 HP: 92/s
 * HP Regen 10+: 0.6% + 19
+* * Assuming 500 HP: 88/s
+* * Assuming 750 HP: 94/s
 * * Assuming 1000 HP: 100/s
 
 
