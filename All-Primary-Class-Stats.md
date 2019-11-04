@@ -79,13 +79,13 @@
 
 **Reaper:**
 
-* HP: 750
+* HP: 600
 
 * Mana: 1000
 
 * Natural Mana Regeneration Every Second: 40
 
-* Base Speed: 13%
+* Base Speed: 10%
 
 
 **Gunman:**
