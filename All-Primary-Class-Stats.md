@@ -41,7 +41,7 @@
 
 * Natural Mana Regeneration Every Second: 35
 
-* Base Speed: 16%
+* Base Speed: 22%
 
 
 **Beast:**
