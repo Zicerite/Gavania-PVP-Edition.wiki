@@ -220,6 +220,17 @@
 * Base Speed: 7%
 
 
+**Archgriffin:**
+
+* HP: 700
+
+* Mana: 1000
+
+* Natural Mana Regeneration Every Second: 40
+
+* Base Speed: 18%
+
+
 **Falk (Playable Story Mode Character):**
 
 * HP: 700
