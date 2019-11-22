@@ -228,7 +228,7 @@
 
 * Natural Mana Regeneration Every Second: 40
 
-* Base Speed: 22%
+* Base Speed: 25%
 
 
 **Falk (Playable Story Mode Character):**
