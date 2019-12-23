@@ -231,6 +231,17 @@
 * Base Speed: 25%
 
 
+**Leviathan:**
+
+* HP: 650
+
+* Mana: 1000
+
+* Natural Mana Regeneration Every Second: 50
+
+* Base Speed: 10%
+
+
 **Falk (Playable Story Mode Character):**
 
 * HP: 700
