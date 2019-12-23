@@ -214,7 +214,7 @@ Note 1: Technically unused by itself, but is active with Disarm to create the Hi
 
 
 # Hitstun:
-Blocks All Attacks from triggering. This is a combination of Disarm and Silence.
+Blocks All Attacks from triggering. This is a combination of Disarm and Silence. You can still move around though.
 
 Note 1: Due to a chat problem, the chat will say that you are "Silenced" rather than in Hitstun.
 
