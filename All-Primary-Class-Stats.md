@@ -252,3 +252,13 @@
 
 * Base Speed: 18%
 
+
+**Foglight (Playable Story Mode Character):**
+
+* HP: 500
+
+* Mana: 1000
+
+* Natural Mana Regeneration Every Second: 50
+
+* Base Speed: 12%
